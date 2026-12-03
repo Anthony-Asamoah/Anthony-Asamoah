@@ -34,9 +34,9 @@ expertise = {
 
 ## 🚀 Product Highlights
 
-**Ghana MSME Digital Platform & Marketplace** — Led the V2 backend transformation of the Ghana Enterprises Agency’s official MSME Gateway, evolving it into a scalable marketplace that connects businesses to the information, tools, and opportunities they need to participate and grow.
+**Ghana MSME Digital Platform & Marketplace** — Led the backend development for the 2nd version of GEA’s official MSME Gateway, evolving it into a digital marketplace that connects businesses to the information, tools, and opportunities they need to grow. Also had major impact on other digital solutions and projects at GI-KACE.
 
-**MHC Pro & MHC Customer Apps** – Part of the engineering team that successfully launched both applications on Apple App Store and Google Play Store, delivering healthcare solutions to end users.
+**MHC Pro & MHC Customer Apps** – One of the initial Tech-Team members, then Led the backend team and now a contractor, that successfully launched the MHC Digital Platform with two apps both on Apple App Store and Google Play Store, delivering healthcare solutions to individual and corporate clients.
 
 ## 🛠️ Core Stack
 
